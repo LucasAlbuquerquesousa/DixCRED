@@ -1032,6 +1032,15 @@ body {
 
 @media (max-width: 480px) {
     
+    htmlhtml, body {
+        overflow-x: hidden;
+  
+    }
+
+    .hamburger {
+        margin-right: 15px;
+    }
+    
     .hero {
         margin-top: -470px;
     }
@@ -1054,6 +1063,7 @@ body {
     }
 
     .banks-grid {
+        margin-left: -19px;
         grid-template-columns: repeat(3, 1fr);
         gap: 1rem;
     }
